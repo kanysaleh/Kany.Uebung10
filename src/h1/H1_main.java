@@ -16,6 +16,6 @@ public class H1_main {
         Grid grid = new Grid(startCells, 4, 5);
 
         grid.computeGeneration(2);
-        
+
     }
 }
